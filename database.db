@@ -1,0 +1,7 @@
+CREATE TABLE xe (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    bien_so TEXT,
+    loai_xe TEXT,
+    thoi_gian_vao TEXT,
+    trang_thai TEXT
+);
